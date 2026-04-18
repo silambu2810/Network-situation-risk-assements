@@ -1,0 +1,51 @@
+.alerts-container {
+  padding: 20px;
+  color: white;
+}
+
+.alert-card {
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.alert-card:hover {
+  transform: scale(1.02);
+}
+
+/* COLORS */
+.alert-card.high {
+  background: linear-gradient(135deg, #7f1d1d, #dc2626);
+}
+
+.alert-card.medium {
+  background: linear-gradient(135deg, #78350f, #facc15);
+  color: black;
+}
+
+.alert-card.safe {
+  background: linear-gradient(135deg, #14532d, #22c55e);
+}
+
+/* PULSE DOT */
+.pulse {
+  width: 10px;
+  height: 10px;
+  background: red;
+  border-radius: 50%;
+  display: inline-block;
+  margin-left: 10px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+.action {
+  margin-top: 10px;
+  font-weight: bold;
+}
